@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: order-service   # must match config file name in Config Server repo
+  cloud:
+    config:
+      uri: http://localhost:8888   # Config Server URL
